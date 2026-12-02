@@ -10,7 +10,7 @@
   "tone": "#174B62",
   "icon": "M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z",
   "photo": "Clinician at a secure workstation",
-  "img": "/_blob/09a3bf3d2144cc8f31aa2568df93fbcd",
+  "img": "images/cyber.jpg",
   "pos": "50% 40%",
   "alt": "Two clinicians reviewing information on a computer screen"
  },
@@ -23,7 +23,7 @@
   "tone": "#0E3242",
   "icon": "M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4",
   "photo": "Reviewing patient records",
-  "img": "/_blob/ac0042ee1f65164d9f199f353dfe9364",
+  "img": "images/records.jpg",
   "pos": "45% 50%",
   "alt": "Clinician holding a tablet beside a colleague"
  },
@@ -36,7 +36,7 @@
   "tone": "#2C5E6E",
   "icon": "M3 6h12v12H3zM15 10l6-3v10l-6-3",
   "photo": "Doctor on a video consult",
-  "img": "/_blob/417b29575058d89f3b1fdf2fee6facc7",
+  "img": "images/telehealth.jpg",
   "pos": "45% 60%",
   "alt": "Doctor speaking with a patient on a laptop video call"
  },
@@ -49,7 +49,7 @@
   "tone": "#5B4A1E",
   "icon": "M7 7h10v10H7zM10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4",
   "photo": "Clinician using AI software",
-  "img": "/_blob/5a849d91eea0917cf316b3a61fa3c969",
+  "img": "images/ai.jpg",
   "pos": "40% 50%",
   "alt": "Clinician reviewing imaging software across two monitors"
  },
@@ -62,7 +62,7 @@
   "tone": "#3A4F5A",
   "icon": "M14 3H6v18h12V9zM14 3v6h6M9 13h6M9 17h6",
   "photo": "Nurse updating records on tablet",
-  "img": "/_blob/024f1a74e46ce643b4c51a11cbd6e94f",
+  "img": "images/tablet.jpg",
   "pos": "50% 50%",
   "alt": "Hand writing on a tablet with a stylus"
  },
@@ -75,7 +75,7 @@
   "tone": "#174B62",
   "icon": "M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z",
   "photo": "Practice reception computer",
-  "img": "/_blob/a9a958227ba851350d6676edda90dc31",
+  "img": "images/reception.jpg",
   "pos": "55% 45%",
   "alt": "Doctor typing on a laptop at her desk"
  },
@@ -88,7 +88,7 @@
   "tone": "#2C5E6E",
   "icon": "M3 4h18v12H3zM8 20h8M12 16v4",
   "photo": "GP practice front desk",
-  "img": "/_blob/0cfab1650c61bd4659b4e3a39c2a5d15",
+  "img": "images/frontdesk.jpg",
   "pos": "50% 50%",
   "alt": "Modern practice reception desk with a display screen"
  },
@@ -101,7 +101,7 @@
   "tone": "#5B4A1E",
   "icon": "M12 3v18M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z",
   "photo": "Nurse explaining an app to a family",
-  "img": "/_blob/4d0bb7c872bdb0d398555da2c809cfd3",
+  "img": "images/nursefamily.jpg",
   "pos": "55% 40%",
   "alt": "Doctor speaking with a patient in a waiting area"
  },
@@ -114,7 +114,7 @@
   "tone": "#0E3242",
   "icon": "M7 2h10v20H7zM11 18h2",
   "photo": "Patient with a health app",
-  "img": "/_blob/612d79df1c8dfac93d9f53141a9e0d58",
+  "img": "images/healthapp.jpg",
   "pos": "55% 50%",
   "alt": "Patient using a pulse oximeter with a phone app"
  },
@@ -127,7 +127,7 @@
   "tone": "#3A4F5A",
   "icon": "M4 20V10M10 20V4M16 20v-7M22 20H2",
   "photo": "Team reviewing a dashboard",
-  "img": "/_blob/3b5a57bd617fe557d3baa02c7e12b025",
+  "img": "images/dashboard.jpg",
   "pos": "50% 40%",
   "alt": "Two colleagues reviewing data on clinical screens"
  },
@@ -140,7 +140,7 @@
   "tone": "#174B62",
   "icon": "M7 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM17 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM2 20c0-3 2.2-5 5-5s5 2 5 5M12 20c0-3 2.2-5 5-5s5 2 5 5",
   "photo": "Clinical team meeting",
-  "img": "/_blob/c53954891c9d6c35f6c15a87ad947870",
+  "img": "images/teammeeting.jpg",
   "pos": "50% 35%",
   "alt": "Three colleagues in discussion around a meeting table"
  },
@@ -153,7 +153,7 @@
   "tone": "#2C5E6E",
   "icon": "M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4",
   "photo": "Doctor messaging on phone",
-  "img": "/_blob/ef50e5ead1e5d5394b6c68663522e562",
+  "img": "images/messaging.jpg",
   "pos": "40% 50%",
   "alt": "Doctor using a smartphone beside a laptop"
  }
