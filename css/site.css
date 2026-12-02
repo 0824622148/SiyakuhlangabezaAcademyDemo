@@ -1,9 +1,9 @@
 /* Shared additions for the static build */
 html { scroll-behavior: smooth; }
-.mobile-menu { display: flex; flex-direction: column; padding: 8px 20px 20px; border-top: 1px solid rgba(255,255,255,.12); background: #0E3242; }
+.mobile-menu { display: flex; flex-direction: column; padding: 8px 20px 20px; border-top: 1px solid rgba(255,255,255,.12); background: #143A58; }
 .mobile-menu[hidden] { display: none; }
-.mobile-menu a { padding: 14px 4px; font-family: Inter, system-ui, sans-serif; font-size: 16px; font-weight: 500; color: #FFFFFF; text-decoration: none; text-transform: none; letter-spacing: 0; border-bottom: 1px solid rgba(255,255,255,.12); }
-.mobile-menu a.mobile-cta { margin-top: 14px; border: 0; border-radius: 8px; background: #D6A82D; color: #252525; text-align: center; font-weight: 600; }
+.mobile-menu a { padding: 14px 4px; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 16px; font-weight: 500; color: #FFFFFF; text-decoration: none; text-transform: none; letter-spacing: 0; border-bottom: 1px solid rgba(255,255,255,.12); }
+.mobile-menu a.mobile-cta { margin-top: 14px; border: 0; border-radius: 8px; background: #D1A327; color: #252525; text-align: center; font-weight: 600; }
 @media (min-width: 861px) { .mobile-menu { display: none !important; } }
 button[disabled] { opacity: .45; cursor: not-allowed; }
-:focus-visible { outline: 3px solid #D6A82D; outline-offset: 2px; }
+:focus-visible { outline: 3px solid #D1A327; outline-offset: 2px; }
