@@ -6,7 +6,7 @@
   panel.className = 'mobile-menu'; panel.id = 'mobile-menu'; panel.hidden = true;
   links.querySelectorAll('a').forEach(function (a) { panel.appendChild(a.cloneNode(true)); });
   var login = document.createElement('a'); login.href = 'learn.html'; login.textContent = 'Login'; panel.appendChild(login);
-  var reg = document.createElement('a'); reg.href = 'index.html#membership'; reg.textContent = 'Register Now'; reg.className = 'mobile-cta'; panel.appendChild(reg);
+  var reg = document.createElement('a'); reg.href = 'index.html#register'; reg.textContent = 'Register Now'; reg.className = 'mobile-cta'; panel.appendChild(reg);
   btn.closest('header').appendChild(panel);
   btn.setAttribute('aria-controls', 'mobile-menu'); btn.setAttribute('aria-expanded', 'false');
   btn.addEventListener('click', function () {

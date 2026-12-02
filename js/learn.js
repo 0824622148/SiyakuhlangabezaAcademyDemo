@@ -38,6 +38,7 @@
     $('done-count').textContent = state.done.length;
     $('len').textContent = c.len;
     $('eyebrow').textContent = c.moduleLabel + ' · Lesson ' + c.num;
+    $('crumb').textContent = 'Lesson ' + c.num;
     $('lesson-title').textContent = c.title;
     $('done-label').textContent = d ? 'Completed' : 'Mark as complete';
     $('done-btn').style.background = d ? '#174B62' : '#FFFFFF';
